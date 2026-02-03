@@ -39,7 +39,9 @@ function App() {
     if (showDigDeeper) {
       return digDeeperQuestions[digDeeperIndex]
     }
-    return questionsData[currentLevel][currentCard]
+    const questions = questionsData[currentLevel]
+    const index = currentCard < questions.length ? currentCard : 0
+    return questions[index]
   }
 
   // Handle next card - draw randomly

@@ -1,16 +1,59 @@
-# React + Vite
+# We're Kinda Friends
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful React card game designed to facilitate meaningful conversations through thoughtful questions.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+"We're Kinda Friends" is an interactive conversation game that helps people connect on a deeper level. The game features three levels of questions, each designed to progressively deepen understanding and connection:
 
-## React Compiler
+- **Perception**: Surface-level questions to break the ice and explore initial impressions
+- **Connection**: Questions that explore relationships and shared experiences
+- **Reflection**: Deep, introspective questions that encourage vulnerability and self-discovery
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- 🎴 **Three Question Levels**: Choose between Perception, Connection, and Reflection
+- 🎲 **Random Card Drawing**: Get random questions from each level
+- 🔍 **Dig Deeper Mechanic**: Wildcard follow-up questions to explore topics further
+- ✨ **Smooth Animations**: Beautiful 3D card flip effects powered by Framer Motion
+- 🎨 **Minimalist Design**: Clean, gradient-based UI built with Tailwind CSS
+- 📱 **Responsive**: Works on desktop and mobile devices
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies
+
+- React 18
+- Vite
+- Tailwind CSS 3
+- Framer Motion
+
+## Getting Started
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) to view it in your browser.
+
+### Build
+
+```bash
+npm run build
+```
+
+## How to Play
+
+1. Choose a level (Perception, Connection, or Reflection)
+2. Click "Next Card" to draw a random question
+3. Discuss the question with your friends
+4. Click "Dig Deeper" to get follow-up questions that encourage deeper exploration
+5. Switch levels to adjust the depth of conversation
+
+Enjoy meaningful conversations! 💜
